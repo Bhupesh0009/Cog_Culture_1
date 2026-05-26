@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 // Base URL for the Express API server
-const API_BASE_URL = 'http://localhost:5000/api/verify';
+const API_BASE_URL = 'https://cog-culture-1-x8pd.onrender.com/api/verify';
 
 const apiClient = axios.create({
   baseURL: API_BASE_URL,
@@ -49,7 +49,7 @@ export const uploadAndVerifyPDF = async (file, onUploadProgress) => {
  */
 export const checkServerHealth = async () => {
   try {
-    const response = await axios.get('http://localhost:5000/');
+    const response = await axios.get('https://cog-culture-1-x8pd.onrender.com/');
     return {
       online: true,
       mode: response.data.mode,
